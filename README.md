@@ -13,7 +13,6 @@
 
 [![Email](https://img.shields.io/badge/contact@nweber.me-0d1117?style=flat-square&logo=maildotru&logoColor=00C4A1)](mailto:contact@nweber.me)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=flat-square&logo=linkedin&logoColor=00C4A1)](https://linkedin.com/in/niklas-weber-488576329/)
-[![42 Heilbronn](https://img.shields.io/badge/42%20Heilbronn-0d1117?style=flat-square&logo=42&logoColor=00C4A1)](https://42heilbronn.de)
 ![Profile Views](https://komarev.com/ghpvc/?username=nweber23&style=flat-square&color=0d1117&label=views)
 
 </div>
